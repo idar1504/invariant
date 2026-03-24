@@ -1,0 +1,65 @@
+{
+  "input": {
+    "attacked": "outputs\\baseline_attacks\\attacked.png",
+    "watermark": "data/hse.png",
+    "model": "models/sync_recovery/mlp_sync_recovery.joblib",
+    "metadata": null
+  },
+  "prediction": {
+    "params": {
+      "theta": -0.04924186084104316,
+      "scale": 1.0028149590334543,
+      "tx": -0.2188882242949787,
+      "ty": 0.7759995898959895
+    },
+    "feature_dim": 8,
+    "feature_file": "outputs\\recovery_oracle_check\\predicted_features.json"
+  },
+  "watermark_metrics": {
+    "no_recovery": {
+      "accuracy": 0.4892578125,
+      "ber": 0.5107421875,
+      "nc": 0.37534046011909267
+    },
+    "predicted_recovery": {
+      "accuracy": 0.48828125,
+      "ber": 0.51171875,
+      "nc": 0.36931110549331253
+    },
+    "oracle_recovery": {
+      "accuracy": 0.505859375,
+      "ber": 0.494140625,
+      "nc": 0.3833619100917712
+    }
+  },
+  "paths": {
+    "attacked_input": "outputs\\recovery_oracle_check\\attacked_input.png",
+    "recovered_predicted": "outputs\\recovery_oracle_check\\recovered_predicted.png",
+    "extracted_no_recovery": "outputs\\recovery_oracle_check\\extracted_no_recovery.png",
+    "extracted_recovered": "outputs\\recovery_oracle_check\\extracted_recovered.png",
+    "extracted_no_recovery_encoded": "outputs\\recovery_oracle_check\\extracted_no_recovery_encoded.png",
+    "extracted_recovered_encoded": "outputs\\recovery_oracle_check\\extracted_recovered_encoded.png",
+    "watermark_reference": "outputs\\recovery_oracle_check\\watermark_reference.png",
+    "recovered_oracle": "outputs\\recovery_oracle_check\\recovered_oracle.png",
+    "extracted_oracle": "outputs\\recovery_oracle_check\\extracted_oracle.png",
+    "extracted_oracle_encoded": "outputs\\recovery_oracle_check\\extracted_oracle_encoded.png"
+  },
+  "oracle": {
+    "true_params": {
+      "theta": 5.0,
+      "scale": 1.02,
+      "tx": 4.0,
+      "ty": -3.0
+    },
+    "pred_minus_true": {
+      "theta": -5.049241860841043,
+      "scale": -0.017185040966545717,
+      "tx": -4.218888224294979,
+      "ty": 3.7759995898959895
+    }
+  },
+  "image_metrics": {
+    "psnr_attacked_vs_predicted_recovered": 26.666168227731603,
+    "psnr_attacked_vs_oracle_recovered": 13.684068372437777
+  }
+}

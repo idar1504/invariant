@@ -1,0 +1,22 @@
+{
+  "feature_names": [
+    "gamma_real",
+    "delta_real",
+    "gamma_i",
+    "delta_i",
+    "gamma_j",
+    "delta_j",
+    "gamma_k",
+    "delta_k"
+  ],
+  "features": {
+    "gamma_real": 0.029474739896849622,
+    "delta_real": 3.574391336539975e-05,
+    "gamma_i": 0.004049608131633766,
+    "delta_i": -7.987733894253403e-06,
+    "gamma_j": 0.0042611398491903705,
+    "delta_j": 3.265355203442006e-06,
+    "gamma_k": 0.0027167228601735057,
+    "delta_k": -4.895014621644549e-06
+  }
+}
